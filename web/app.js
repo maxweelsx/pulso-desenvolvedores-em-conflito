@@ -32,7 +32,8 @@ async function carregarChamados() {
   try {
     const status = document.querySelector('#filtro-status').value;
     const ordem = document.querySelector('#ordem').value;
-    const resposta = await fetch(`/api/chamados?status=${encodeURIComponent(status)}&ordem=${encodeURIComponent(ordem)}`);
+    const setor = document.querySelector('#filtro-setor').value;
+    const resposta = await fetch(`/api/chamados?status=${encodeURIComponent(status)}&ordem=${encodeURIComponent(ordem)}&setor=${encodeURIComponent(setor)}`);
     if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
     const chamados = await resposta.json();
     renderizarChamados(chamados);
@@ -57,5 +58,6 @@ async function carregarResumo() {
 botaoAtualizar.addEventListener('click', () => { carregarChamados(); carregarResumo(); });
 document.querySelector('#filtro-status').addEventListener('change', carregarChamados);
 document.querySelector('#ordem').addEventListener('change', carregarChamados);
+document.querySelector('#filtro-setor').addEventListener('change', carregarChamados);
 carregarChamados();
 carregarResumo();
