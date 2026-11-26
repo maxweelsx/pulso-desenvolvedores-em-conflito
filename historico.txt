@@ -1,0 +1,24 @@
+*   2368cb8 (HEAD -> main) Merge branch 'feature/setor'
+|\  
+| * 9734588 (feature/setor) feat: adiciona filtro por setor (Administrativo, Infraestrutura, Sistemas)
+|/  
+*   846804f merge: integra ordenação por prioridade com filtro de status
+|\  
+| * c889400 (origin/feature/ordenacao) docs: apresentar criterios sem pontuacao definida
+| * b103f7a feat: ordenar chamados por prioridade
+* |   1ce2ae2 merge: integra filtro por status com atualização de indicadores
+|\ \  
+| * | e0e3d6a (origin/feature/filtros) docs: apresentar criterios sem pontuacao definida
+| * | 522d7d1 feat: filtro de chamados por status
+| |/  
+* |   2bbaf94 Merge remote-tracking branch 'origin/feature/resumo'
+|\ \  
+| * | 7078ede (origin/feature/resumo) docs: apresentar criterios sem pontuacao definida
+| * | 8178a02 feat: indicadores de atendimento no painel
+| |/  
+* | bf2a44c (origin/main, origin/HEAD) Update section titles in README.md for consistency
+* | 7f7fa20 Update README.md
+* | 10a592a docs: apresentar criterios sem pontuacao definida
+|/  
+* 9f72fc4 docs: unificar orientacoes e enunciado no README
+* 3380f44 chore: painel inicial de chamados
